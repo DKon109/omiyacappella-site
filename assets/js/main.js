@@ -358,10 +358,15 @@
       if (lastFocus) lastFocus.focus();
     };
 
-    /* Steps over whatever the active filter is showing, so ← → stays in step
-       with the grid the viewer is looking at. */
+    var hasLocalMedia = function (item) {
+      return Boolean(item.dataset.src || item.dataset.video);
+    };
+
+    /* Step through visible items that can open in the lightbox. */
     var stepLb = function (delta) {
-      var shown = galItems.filter(function (i) { return !i.classList.contains('is-hidden'); });
+      var shown = galItems.filter(function (item) {
+        return hasLocalMedia(item) && !item.classList.contains('is-hidden');
+      });
       if (!shown.length) return;
       var at = shown.indexOf(galItems[lbIndex]);
       var next = shown[(at + delta + shown.length) % shown.length];
@@ -370,6 +375,7 @@
     };
 
     galItems.forEach(function (item, i) {
+      if (!hasLocalMedia(item)) return;
       item.addEventListener('click', function (e) {
         // Leave cmd/ctrl-click and middle-click to open X in a new tab.
         if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;

@@ -70,7 +70,7 @@
     <div class="container" style="position:relative;z-index:1">
       <p class="page-hero__en">Videos &amp; Recordings</p>
       <h1 class="page-hero__title">ギャラリー</h1>
-      <p class="sec-head__lead" style="margin-top:20px">イベント出演時の演奏動画と、企画バンドの音源をまとめています。カードをクリックすると、このページのまま再生できます。</p>
+      <p class="sec-head__lead" style="margin-top:20px">イベント出演時の演奏動画と、企画バンドの音源をまとめています。演奏はこのページまたはリンク先のXで再生できます。</p>
       <p class="breadcrumb"><a href="./">Home</a> ／ ギャラリー</p>
     </div>
   </section>
@@ -86,6 +86,17 @@
 
       <div class="gal-grid reveal" id="galGrid">
 
+        <a class="gal-item gal-item--video" id="boyfriend" data-kind="video"
+           href="https://x.com/OMIYAacappella/status/2132106676392329579" target="_blank" rel="noopener">
+          <img src="./assets/img/logo.jpg" alt="" loading="lazy">
+          <span class="gal-item__play" aria-hidden="true"></span>
+          <span class="gal-item__meta">
+            <span class="gal-item__kind">Video · X</span>
+            <span class="gal-item__title">ボーイフレンド／aiko</span>
+            <span class="gal-item__sub">3時間企画 · 2026.12.12 · Xで見る</span>
+          </span>
+        </a>
+
         <a class="gal-item gal-item--wide gal-item--video" data-kind="video"
            href="https://x.com/OMIYAacappella/status/2053350183833145686" target="_blank" rel="noopener"
            data-video="./assets/video/maihama.mp4">
@@ -98,16 +109,17 @@
           </span>
         </a>
 
-        <button type="button" class="gal-item gal-item--video" data-kind="video"
+        <a id="kurogewagyu" class="gal-item gal-item--video" data-kind="video"
+           href="https://x.com/OMIYAacappella/status/2100887425690288379" target="_blank" rel="noopener"
            data-video="./assets/video/kurogewagyu.mp4">
           <img src="./assets/img/v-kurogewagyu.jpg" alt="スタジオで歌うメンバー" loading="lazy">
           <span class="gal-item__play" aria-hidden="true"></span>
           <span class="gal-item__meta">
             <span class="gal-item__kind">Video · 00:55</span>
-            <span class="gal-item__title">黒毛和牛上塩たん焼き680円／大塚愛</span>
+            <span class="gal-item__title">黒毛和牛上塩タン焼680円／大塚愛</span>
             <span class="gal-item__sub">3時間限定の企画アカペラ — 2026.08.23</span>
           </span>
-        </button>
+        </a>
         <a class="gal-item gal-item--video" data-kind="video"
            href="https://x.com/OMIYAacappella/status/2012499857731190974" target="_blank" rel="noopener"
            data-video="./assets/video/keseraSera.mp4">
